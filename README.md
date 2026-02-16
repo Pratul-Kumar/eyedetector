@@ -2,6 +2,8 @@
 
 This project is a real-time eye monitoring system that uses a webcam to track a person's eyes and detect signs of drowsiness. It is built without the use of neural networks or pre-existing datasets, relying instead on deterministic, math-based detection from facial landmarks.
 
+### https://www.linkedin.com/posts/pratul21_computervision-opencv-mediapipe-activity-7429056274744561664-Zd1V?utm_source=share&utm_medium=member_desktop&rcm=ACoAADlNG10BQj0pxLpcWe83XwyIUX5FNjSwHYI
+
 ## Features
 
 *   **Real-Time Drowsiness Detection:** Monitors eye movements to detect signs of driver fatigue.
